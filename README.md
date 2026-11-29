@@ -1,28 +1,28 @@
 # Halo stats
 
-Updated 2026-11-28T17:21:47+00:00 by the `Stats snapshot` workflow on [yogeshpaliyal/Halo](https://github.com/yogeshpaliyal/Halo).
+Updated 2026-11-29T11:52:08+00:00 by the `Stats snapshot` workflow on [yogeshpaliyal/Halo](https://github.com/yogeshpaliyal/Halo).
 Collected from GitHub's APIs only; the Halo app contains no tracking.
 
 | Metric | Value |
 | --- | --- |
-| Total APK downloads (all releases) | 969 |
+| Total APK downloads (all releases) | 997 |
 | Stars | 27 (+11 in 7 days) |
 | Forks | 2 |
 | Open issues and PRs | 3 |
-| Repo views, last 14 days | 560 (306 unique-day visitors) |
+| Repo views, last 14 days | 600 (317 unique-day visitors) |
 
 ## Downloads by release
 
 | Release | Downloads |
 | --- | --- |
-| v0.1.3 | 314 |
+| v0.1.3 | 315 |
 | v0.1.7 | 141 |
-| latest-master | 96 |
-| v0.1.11 | 74 |
+| latest-master | 101 |
+| v0.1.11 | 94 |
 | v0.1.6 | 61 |
 | v0.1.9 | 60 |
+| v0.1.10 | 53 |
 | v0.1.8 | 52 |
-| v0.1.10 | 51 |
 | v0.1.1 | 37 |
 | v0.1.4 | 37 |
 | v0.1.0 | 24 |
@@ -32,15 +32,15 @@ Collected from GitHub's APIs only; the Halo app contains no tracking.
 
 | Site | Views | Unique |
 | --- | --- | --- |
-| youtube.com | 94 | 57 |
-| github.com | 25 | 17 |
-| com.reddit.frontpage | 17 | 17 |
+| youtube.com | 87 | 53 |
+| github.com | 28 | 21 |
+| com.reddit.frontpage | 16 | 16 |
+| Google | 10 | 8 |
 | reddit.com | 9 | 7 |
 | xdaforums.com | 7 | 3 |
-| Google | 6 | 4 |
 | com.linkedin.android | 2 | 1 |
 | m.youtube.com | 2 | 2 |
 | org.telegram.plus | 2 | 2 |
-| linkedin.com | 1 | 1 |
+| Bing | 1 | 1 |
 
 Raw data: `downloads.csv`, `repo.csv`, `views.csv`, `clones.csv`, `referrers.csv`.
