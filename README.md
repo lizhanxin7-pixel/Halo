@@ -1,15 +1,14 @@
 # Halo stats
 
-Updated 2026-12-09T16:34:10+00:00 by the `Stats snapshot` workflow on [yogeshpaliyal/Halo](https://github.com/yogeshpaliyal/Halo).
+Updated 2026-12-10T14:30:35+00:00 by the `Stats snapshot` workflow on [lizhanxin7-pixel/Halo](https://github.com/lizhanxin7-pixel/Halo).
 Collected from GitHub's APIs only; the Halo app contains no tracking.
 
 | Metric | Value |
 | --- | --- |
 | Total APK downloads (all releases) | 1350 |
-| Stars | 32 (+3 in 7 days) |
-| Forks | 3 |
+| Stars | 0 (-29 in 7 days) |
+| Forks | 0 |
 | Open issues and PRs | 0 |
-| Repo views, last 14 days | 679 (337 unique-day visitors) |
 
 ## Downloads by release
 
@@ -30,18 +29,4 @@ Collected from GitHub's APIs only; the Halo app contains no tracking.
 | v0.1.0 | 24 |
 | v0.1.5 | 22 |
 
-## Top referrers (last 14 days)
-
-| Site | Views | Unique |
-| --- | --- | --- |
-| github.com | 43 | 31 |
-| youtube.com | 43 | 19 |
-| Google | 26 | 20 |
-| com.reddit.frontpage | 7 | 5 |
-| chatgpt.com | 6 | 5 |
-| reddit.com | 4 | 3 |
-| github.yogeshpaliyal.com | 2 | 2 |
-| Bing | 1 | 1 |
-| linkedin.com | 1 | 1 |
-
-Raw data: `downloads.csv`, `repo.csv`, `views.csv`, `clones.csv`, `referrers.csv`.
+Raw data: `downloads.csv`, `repo.csv`.
