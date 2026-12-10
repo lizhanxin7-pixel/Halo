@@ -5,6 +5,8 @@
 <p align="center"><b>Hold the edge bubble, slide to an app, let go.</b><br>
 Switch between your apps with one thumb, without opening the recents screen.</p>
 
+> **Fork note:** This fork is based on the original [Halo](https://github.com/yogeshpaliyal/Halo) by [Yogesh Paliyal](https://github.com/yogeshpaliyal), with a Simplified Chinese (简体中文) translation added. The original work is released under the MIT License, Copyright (c) 2026 Yogesh Paliyal — the copyright notice and license text are kept unchanged in [LICENSE](LICENSE). All credit for Halo itself belongs to the original author.
+
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.yogeshpaliyal.halo"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="80"></a>
 </p>
